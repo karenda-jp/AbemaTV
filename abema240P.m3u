@@ -33,9 +33,6 @@ https://linear-abematv.akamaized.net/preview/channel/anime-special-3/playlist.m3
 #EXTINF:-1 tvg-id="anime-special-4" tvg-logo="https://image.p-c2-x.abema-tv.com/image/channels/anime-special-4/logo.png?height=48&quality=30&version=20200413&width=128" group-title="Abema_Anime" ,アニメSPECIAL4
 https://linear-abematv.akamaized.net/preview/channel/anime-special-4/playlist.m3u8
 
-#EXTINF:-1 tvg-id="jumpfesta" tvg-logo="https://image.p-c2-x.abema-tv.com/image/channels/jumpfesta/logo.png?height=48&quality=30&version=20200413&width=128" group-title="Abema_Anime" ,ジャンプフェスタチャンネル
-https://linear-abematv.akamaized.net/preview/channel/jumpfesta/playlist.m3u8
-
 #EXTINF:-1 tvg-id="bungosd" tvg-logo="https://image.p-c2-x.abema-tv.com/image/channels/bungosd/logo.png?height=48&quality=30&version=20200413&width=128" group-title="Abema_240p" ,文豪ストレイドッグスチャンネル
 https://linear-abematv.akamaized.net/preview/channel/bungosd/playlist.m3u8
 
@@ -77,9 +74,6 @@ https://linear-abematv.akamaized.net/preview/channel/chibimaruko/playlist.m3u8
 
 #EXTINF:-1 tvg-id="atashinchi" tvg-logo="https://image.p-c2-x.abema-tv.com/image/channels/atashinchi/logo.png?height=48&quality=30&version=20200413&width=128" group-title="Abema_Anime" ,あたしンちチャンネル
 https://linear-abematv.akamaized.net/preview/channel/atashinchi/playlist.m3u8
-
-#EXTINF:-1 tvg-id="chiikawa" tvg-logo="https://image.p-c2-x.abema-tv.com/image/channels/chiikawa/logo.png?height=48&quality=30&version=20200413&width=128" group-title="Abema_Anime" ,ちいかわチャンネル
-https://linear-abematv.akamaized.net/preview/channel/chiikawa/playlist.m3u8
 
 #EXTINF:-1 tvg-id="pokemon-1" tvg-logo="https://image.p-c2-x.abema-tv.com/image/channels/pokemon-1/logo.png?height=48&quality=30&version=20200413&width=128" group-title="Abema_Anime" ,アニメ ポケットモンスターチャンネル1
 https://linear-abematv.akamaized.net/preview/channel/pokemon-1/playlist.m3u8
@@ -156,11 +150,11 @@ https://linear-abematv.akamaized.net/preview/channel/shogi/playlist.m3u8
 #EXTINF:-1 tvg-id="world-sports" tvg-logo="https://image.p-c2-x.abema-tv.com/image/channels/world-sports/logo.png?height=48&quality=30&version=20200413&width=128" group-title="Abema_240p" ,SPORTSチャンネル
 https://linear-abematv.akamaized.net/preview/channel/world-sports/playlist.m3u8
 
-#EXTINF:-1 tvg-id="motor-sport" tvg-logo="https://image.p-c2-x.abema-tv.com/image/channels/motor-sport/logo.png?height=48&quality=30&version=20200413&width=128" group-title="Abema_240p" ,MOTOR SPORTチャンネル
-https://linear-abematv.akamaized.net/preview/channel/motor-sport/playlist.m3u8
-
 #EXTINF:-1 tvg-id="fighting-sports" tvg-logo="https://image.p-c2-x.abema-tv.com/image/channels/fighting-sports/logo.png?height=48&quality=30&version=20200413&width=128" group-title="Abema_240p" ,格闘チャンネル
 https://linear-abematv.akamaized.net/preview/channel/fighting-sports/playlist.m3u8
+
+#EXTINF:-1 tvg-id="rizin" tvg-logo="https://image.p-c2-x.abema-tv.com/image/channels/rizin/logo.png?height=48&quality=30&version=20200413&width=128" group-title="Abema_240p" ,RIZINチャンネル
+https://linear-abematv.akamaized.net/preview/channel/rizin/playlist.m3u8
 
 #EXTINF:-1 tvg-id="njpw" tvg-logo="https://image.p-c2-x.abema-tv.com/image/channels/njpw/logo.png?height=48&quality=30&version=20200413&width=128" group-title="Abema_240p" ,新日本プロレスチャンネル
 https://linear-abematv.akamaized.net/preview/channel/njpw/playlist.m3u8
