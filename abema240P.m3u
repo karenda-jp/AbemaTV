@@ -171,6 +171,9 @@ https://linear-abematv.akamaized.net/preview/channel/rizin/playlist.m3u8
 #EXTINF:-1 tvg-id="njpw" tvg-logo="https://image.p-c2-x.abema-tv.com/image/channels/njpw/logo.png?height=48&quality=30&version=20200413&width=128" group-title="Abema_240p" ,新日本プロレスチャンネル
 https://linear-abematv.akamaized.net/preview/channel/njpw/playlist.m3u8
 
+#EXTINF:-1 tvg-id="noah" tvg-logo="https://image.p-c2-x.abema-tv.com/image/channels/noah/logo.png?height=48&quality=30&version=20200413&width=128" group-title="Abema_240p" ,NOAHチャンネル
+https://linear-abematv.akamaized.net/preview/channel/noah/playlist.m3u8
+
 #EXTINF:-1 tvg-id="hiphop" tvg-logo="https://image.p-c2-x.abema-tv.com/image/channels/hiphop/logo.png?height=48&quality=30&version=20200413&width=128" group-title="Abema_240p" ,HIPHOPチャンネル
 https://linear-abematv.akamaized.net/preview/channel/hiphop/playlist.m3u8
 
