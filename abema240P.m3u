@@ -84,6 +84,9 @@ https://linear-abematv.akamaized.net/preview/channel/atashinchi/playlist.m3u8
 #EXTINF:-1 tvg-id="doraemon" tvg-logo="https://image.p-c2-x.abema-tv.com/image/channels/doraemon/logo.png?height=48&quality=30&version=20200413&width=128" group-title="Abema_Anime" ,ドラえもんチャンネル
 https://linear-abematv.akamaized.net/preview/channel/doraemon/playlist.m3u8
 
+#EXTINF:-1 tvg-id="shinchan" tvg-logo="https://image.p-c2-x.abema-tv.com/image/channels/shinchan/logo.png?height=48&quality=30&version=20200413&width=128" group-title="Abema_Anime" ,クレヨンしんちゃんチャンネル
+https://linear-abematv.akamaized.net/preview/channel/shinchan/playlist.m3u8
+
 #EXTINF:-1 tvg-id="pokemon-1" tvg-logo="https://image.p-c2-x.abema-tv.com/image/channels/pokemon-1/logo.png?height=48&quality=30&version=20200413&width=128" group-title="Abema_Anime" ,アニメ ポケットモンスターチャンネル1
 https://linear-abematv.akamaized.net/preview/channel/pokemon-1/playlist.m3u8
 
@@ -165,11 +168,11 @@ https://linear-abematv.akamaized.net/preview/channel/mahjong/playlist.m3u8
 #EXTINF:-1 tvg-id="shogi" tvg-logo="https://image.p-c2-x.abema-tv.com/image/channels/shogi/logo.png?height=48&quality=30&version=20200413&width=128" group-title="Abema_240p" ,将棋チャンネル
 https://linear-abematv.akamaized.net/preview/channel/shogi/playlist.m3u8
 
+#EXTINF:-1 tvg-id="poker" tvg-logo="https://image.p-c2-x.abema-tv.com/image/channels/poker/logo.png?height=48&quality=30&version=20200413&width=128" group-title="Abema_240p" ,ポーカーチャンネル
+https://linear-abematv.akamaized.net/preview/channel/poker/playlist.m3u8
+
 #EXTINF:-1 tvg-id="world-sports" tvg-logo="https://image.p-c2-x.abema-tv.com/image/channels/world-sports/logo.png?height=48&quality=30&version=20200413&width=128" group-title="Abema_240p" ,SPORTSチャンネル
 https://linear-abematv.akamaized.net/preview/channel/world-sports/playlist.m3u8
-
-#EXTINF:-1 tvg-id="motor-sport" tvg-logo="https://image.p-c2-x.abema-tv.com/image/channels/motor-sport/logo.png?height=48&quality=30&version=20200413&width=128" group-title="Abema_240p" ,MOTOR SPORTチャンネル
-https://linear-abematv.akamaized.net/preview/channel/motor-sport/playlist.m3u8
 
 #EXTINF:-1 tvg-id="fighting-sports" tvg-logo="https://image.p-c2-x.abema-tv.com/image/channels/fighting-sports/logo.png?height=48&quality=30&version=20200413&width=128" group-title="Abema_240p" ,格闘チャンネル
 https://linear-abematv.akamaized.net/preview/channel/fighting-sports/playlist.m3u8
